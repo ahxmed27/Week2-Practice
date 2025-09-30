@@ -1,3 +1,5 @@
+package com.pluralsight;
+
 import java.util.Scanner;
 import java.util.regex.Pattern;
 
